@@ -1,0 +1,70 @@
+﻿Tematica,Carpeta arbol,Categoria,Cuando,GIF,HTML,Titular banner
+NAV,01 Gestion Preventiva,Preventiva,1 al 4 dic (dias -4 a -1),DIC_NAV_Preventiva.gif,Email_DIC_NAV_Preventiva.html,Recibe las fiestas con tu pago al día.
+NAV,01 Gestion Preventiva,Dia 0,5 dic (dia 0),DIC_NAV_Dia0.gif,Email_DIC_NAV_Dia0.html,Hoy es tu día de pago. Evita el cargo de $200.
+NAV,02 Mora Sin Contacto P1,Mora 1 a 14 · P1,6 al 19 dic (dias 1 a 14),DIC_NAV_Mora1a14_P1.gif,Email_DIC_NAV_Mora1a14_P1.html,Tu tarjeta está bloqueada. Reactívala antes de Navidad.
+NAV,03 Mora Sin Contacto P2,Mora 1 a 14 · P2,6 al 19 dic (dias 1 a 14),DIC_NAV_Mora1a14_P2.gif,Email_DIC_NAV_Mora1a14_P2.html,No dejes que la mora te quite las fiestas.
+NAV,04 Mora Sin Contacto P3,Mora 1 a 14 · P3,6 al 19 dic (dias 1 a 14),DIC_NAV_Mora1a14_P3.gif,Email_DIC_NAV_Mora1a14_P3.html,Ponte al día y celebra tranquilo.
+NAV,05 Mora Sin Contacto P4,Mora 1 a 14 · P4,6 al 19 dic (dias 1 a 14),DIC_NAV_Mora1a14_P4.gif,Email_DIC_NAV_Mora1a14_P4.html,"Aún estás a tiempo, ponte al día hoy."
+NAV,06 Mora Sin Contacto P5,Mora 1 a 14 · P5,6 al 19 dic (dias 1 a 14),DIC_NAV_Mora1a14_P5.gif,Email_DIC_NAV_Mora1a14_P5.html,Sabemos que fue un descuido.
+NAV,02 Mora Sin Contacto P1,Dia 15 · P1,20 dic (dia 15),DIC_NAV_Dia15_P1.gif,Email_DIC_NAV_Dia15_P1.html,El 21 de diciembre se cargan $150 más.
+NAV,03 Mora Sin Contacto P2,Dia 15 · P2,20 dic (dia 15),DIC_NAV_Dia15_P2.gif,Email_DIC_NAV_Dia15_P2.html,Paga hoy y ahórrate $150 estas fiestas.
+NAV,04 Mora Sin Contacto P3,Dia 15 · P3,20 dic (dia 15),DIC_NAV_Dia15_P3.gif,Email_DIC_NAV_Dia15_P3.html,Mañana se suman $150. Hoy puedes evitarlo.
+NAV,05 Mora Sin Contacto P4,Dia 15 · P4,20 dic (dia 15),DIC_NAV_Dia15_P4.gif,Email_DIC_NAV_Dia15_P4.html,Hoy todavía estás a tiempo.
+NAV,06 Mora Sin Contacto P5,Dia 15 · P5,20 dic (dia 15),DIC_NAV_Dia15_P5.gif,Email_DIC_NAV_Dia15_P5.html,Cuida tu historial y evita $150 más.
+NAV,02 Mora Sin Contacto P1,Dia 16 · P1,21 dic (dia 16),DIC_NAV_Dia16_P1.gif,Email_DIC_NAV_Dia16_P1.html,Se cargaron $150 a tu deuda.
+NAV,03 Mora Sin Contacto P2,Dia 16 · P2,21 dic (dia 16),DIC_NAV_Dia16_P2.gif,Email_DIC_NAV_Dia16_P2.html,Ya se sumaron $150. Evita $100 más.
+NAV,04 Mora Sin Contacto P3,Dia 16 · P3,21 dic (dia 16),DIC_NAV_Dia16_P3.gif,Email_DIC_NAV_Dia16_P3.html,Evita más cargos antes de Navidad.
+NAV,05 Mora Sin Contacto P4,Dia 16 · P4,21 dic (dia 16),DIC_NAV_Dia16_P4.gif,Email_DIC_NAV_Dia16_P4.html,Aún puedes evitar más cargos.
+NAV,06 Mora Sin Contacto P5,Dia 16 · P5,21 dic (dia 16),DIC_NAV_Dia16_P5.gif,Email_DIC_NAV_Dia16_P5.html,Corrígelo hoy y cuida tu historial.
+NAV,02 Mora Sin Contacto P1,Dias 17 a 19 · P1,22 al 24 dic (dias 17 a 19),DIC_NAV_Dias17a19_P1.gif,Email_DIC_NAV_Dias17a19_P1.html,Recibe la Navidad sin más cargos.
+NAV,03 Mora Sin Contacto P2,Dias 17 a 19 · P2,22 al 24 dic (dias 17 a 19),DIC_NAV_Dias17a19_P2.gif,Email_DIC_NAV_Dias17a19_P2.html,"Esta Navidad, frena los cargos."
+NAV,04 Mora Sin Contacto P3,Dias 17 a 19 · P3,22 al 24 dic (dias 17 a 19),DIC_NAV_Dias17a19_P3.gif,Email_DIC_NAV_Dias17a19_P3.html,Cierra tu pendiente antes de Navidad.
+NAV,05 Mora Sin Contacto P4,Dias 17 a 19 · P4,22 al 24 dic (dias 17 a 19),DIC_NAV_Dias17a19_P4.gif,Email_DIC_NAV_Dias17a19_P4.html,Recibe la Navidad con tu tarjeta activa.
+NAV,06 Mora Sin Contacto P5,Dias 17 a 19 · P5,22 al 24 dic (dias 17 a 19),DIC_NAV_Dias17a19_P5.gif,Email_DIC_NAV_Dias17a19_P5.html,Vuelve a estar al día esta Navidad.
+NAV,11 Otros Mejor Gestion,Mejor gestion · Sin compromiso,6 al 24 dic (en mora),DIC_NAV_MG_SinCompromiso.gif,Email_DIC_NAV_MG_SinCompromiso.html,"Estas fiestas, ponte al día."
+NAV,09 Rechazado No contesta,Mejor gestion · Rechazado / No contesta,6 al 24 dic (en mora),DIC_NAV_MG_Rechazado.gif,Email_DIC_NAV_MG_Rechazado.html,"Sin llamadas, a tu manera."
+NAV,07 Mejor Gestion Leido,Mejor gestion · Leido,6 al 24 dic (en mora),DIC_NAV_MG_Leido.gif,Email_DIC_NAV_MG_Leido.html,¿Retomamos donde lo dejamos?
+NAV,10 Cobranza Saldo bajo,Mejor gestion · Saldos bajos,6 al 24 dic (en mora),DIC_NAV_MG_SaldosBajos.gif,Email_DIC_NAV_MG_SaldosBajos.html,Un solo pago y quedas al día.
+NAV,11 Otros Mejor Gestion,Mejor gestion · Compromiso roto 1a vez,6 al 24 dic (en mora),DIC_NAV_MG_Roto1aVez.gif,Email_DIC_NAV_MG_Roto1aVez.html,Un imprevisto no te define.
+NAV,11 Otros Mejor Gestion,Mejor gestion · Compromiso roto recurrente,6 al 24 dic (en mora),DIC_NAV_MG_RotoRecurrente.gif,Email_DIC_NAV_MG_RotoRecurrente.html,"Esta vez, hagámoslo realidad."
+NAV,11 Otros Mejor Gestion,Mejor gestion · Contacto directo,6 al 24 dic (en mora),DIC_NAV_MG_ContactoDirecto.gif,Email_DIC_NAV_MG_ContactoDirecto.html,"Como lo platicamos, paga hoy."
+NAV,08 Pick Quincena y Cierre Mes,Pico quincena · dia 13,13 dic,DIC_NAV_Quincena_Dia13.gif,Email_DIC_NAV_Quincena_Dia13.html,Llega la quincena y llegan las fiestas.
+NAV,08 Pick Quincena y Cierre Mes,Pico quincena · dia 14,14 dic,DIC_NAV_Quincena_Dia14.gif,Email_DIC_NAV_Quincena_Dia14.html,Mañana cobras. Deja listo tu pago.
+NAV,08 Pick Quincena y Cierre Mes,Pico quincena · dia 15,15 dic,DIC_NAV_Quincena_Dia15.gif,Email_DIC_NAV_Quincena_Dia15.html,Hoy cobraste. Paga primero tu tarjeta.
+NAV,08 Pick Quincena y Cierre Mes,Pico quincena · dia 16,16 dic,DIC_NAV_Quincena_Dia16.gif,Email_DIC_NAV_Quincena_Dia16.html,¿Ya llegó tu aguinaldo? Ponte al día hoy.
+NAV,08 Pick Quincena y Cierre Mes,Pico quincena · dia 17,17 dic,DIC_NAV_Quincena_Dia17.gif,Email_DIC_NAV_Quincena_Dia17.html,Empieza las fiestas sin pendientes.
+NAV,12 Triggers,Trigger · No contesta / Buzon,"6 al 24 dic (en mora, tras la llamada)",DIC_NAV_TRG_NoContesta.gif,Email_DIC_NAV_TRG_NoContesta.html,Te llamamos y no te encontramos.
+NAV,12 Triggers,Trigger · Rechazado,"6 al 24 dic (en mora, tras la llamada)",DIC_NAV_TRG_Rechazado.gif,Email_DIC_NAV_TRG_Rechazado.html,"Sin llamadas: tu pago, en minutos."
+NAV,12 Triggers,Trigger · Sin compromiso,"6 al 24 dic (en mora, tras la llamada)",DIC_NAV_TRG_SinCompromiso.gif,Email_DIC_NAV_TRG_SinCompromiso.html,Elige tu momento antes del próximo cargo.
+NAV,12 Triggers,Trigger · Compromiso,"6 al 24 dic (en mora, tras la llamada)",DIC_NAV_TRG_Compromiso.gif,Email_DIC_NAV_TRG_Compromiso.html,Gracias por tu compromiso de pago.
+NAV,12 Triggers,Trigger · Intencion de pago,"6 al 24 dic (en mora, tras la llamada)",DIC_NAV_TRG_IntencionPago.gif,Email_DIC_NAV_TRG_IntencionPago.html,Tu pago está a un clic.
+AN,02 Mora Sin Contacto P1,Dias 21 a 24 · P1,26 al 29 dic (dias 21 a 24),DIC_AN_Dias21a24_P1.gif,Email_DIC_AN_Dias21a24_P1.html,No empieces 2027 con más cargos.
+AN,03 Mora Sin Contacto P2,Dias 21 a 24 · P2,26 al 29 dic (dias 21 a 24),DIC_AN_Dias21a24_P2.gif,Email_DIC_AN_Dias21a24_P2.html,Cierra el año sin $100 más.
+AN,04 Mora Sin Contacto P3,Dias 21 a 24 · P3,26 al 29 dic (dias 21 a 24),DIC_AN_Dias21a24_P3.gif,Email_DIC_AN_Dias21a24_P3.html,Cierra 2026 con tu tarjeta al día.
+AN,05 Mora Sin Contacto P4,Dias 21 a 24 · P4,26 al 29 dic (dias 21 a 24),DIC_AN_Dias21a24_P4.gif,Email_DIC_AN_Dias21a24_P4.html,Empieza 2027 sin pendientes.
+AN,06 Mora Sin Contacto P5,Dias 21 a 24 · P5,26 al 29 dic (dias 21 a 24),DIC_AN_Dias21a24_P5.gif,Email_DIC_AN_Dias21a24_P5.html,Cierra el año como siempre: al día.
+AN,02 Mora Sin Contacto P1,Dia 24 · P1,29 dic (dia 24),DIC_AN_Dia24_P1.gif,Email_DIC_AN_Dia24_P1.html,Mañana se suman $100. Hoy puedes evitarlo.
+AN,06 Mora Sin Contacto P5,Dia 24 · P5,29 dic (dia 24),DIC_AN_Dia24_P5.gif,Email_DIC_AN_Dia24_P5.html,Hoy es el último día para evitar $100 más.
+AN,02 Mora Sin Contacto P1,Dia 25 · P1,30 y 31 dic (dias 25 y 26),DIC_AN_Dia25_P1.gif,Email_DIC_AN_Dia25_P1.html,Cuida tu historial en Buró de Crédito.
+AN,03 Mora Sin Contacto P2,Dia 25 · P2,30 y 31 dic (dias 25 y 26),DIC_AN_Dia25_P2.gif,Email_DIC_AN_Dia25_P2.html,Tu historial crediticio también cierra el año.
+AN,04 Mora Sin Contacto P3,Dia 25 · P3,30 y 31 dic (dias 25 y 26),DIC_AN_Dia25_P3.gif,Email_DIC_AN_Dia25_P3.html,Empieza 2027 con tu cuenta en orden.
+AN,05 Mora Sin Contacto P4,Dia 25 · P4,30 y 31 dic (dias 25 y 26),DIC_AN_Dia25_P4.gif,Email_DIC_AN_Dia25_P4.html,Cuida tu historial desde el inicio.
+AN,06 Mora Sin Contacto P5,Dia 25 · P5,30 y 31 dic (dias 25 y 26),DIC_AN_Dia25_P5.gif,Email_DIC_AN_Dia25_P5.html,Recupera tu buen historial.
+AN,11 Otros Mejor Gestion,Mejor gestion · Sin compromiso,26 al 31 dic (en mora),DIC_AN_MG_SinCompromiso.gif,Email_DIC_AN_MG_SinCompromiso.html,Cierra el año con tu tarjeta al día.
+AN,09 Rechazado No contesta,Mejor gestion · Rechazado / No contesta,26 al 31 dic (en mora),DIC_AN_MG_Rechazado.gif,Email_DIC_AN_MG_Rechazado.html,"Sin llamadas, empieza 2027 al día."
+AN,07 Mejor Gestion Leido,Mejor gestion · Leido,26 al 31 dic (en mora),DIC_AN_MG_Leido.gif,Email_DIC_AN_MG_Leido.html,¿Retomamos donde lo dejamos?
+AN,10 Cobranza Saldo bajo,Mejor gestion · Saldos bajos,26 al 31 dic (en mora),DIC_AN_MG_SaldosBajos.gif,Email_DIC_AN_MG_SaldosBajos.html,Un solo pago y empiezas 2027 al día.
+AN,11 Otros Mejor Gestion,Mejor gestion · Compromiso roto 1a vez,26 al 31 dic (en mora),DIC_AN_MG_Roto1aVez.gif,Email_DIC_AN_MG_Roto1aVez.html,Un imprevisto no te define.
+AN,11 Otros Mejor Gestion,Mejor gestion · Compromiso roto recurrente,26 al 31 dic (en mora),DIC_AN_MG_RotoRecurrente.gif,Email_DIC_AN_MG_RotoRecurrente.html,Que 2027 empiece con tu pago cumplido.
+AN,11 Otros Mejor Gestion,Mejor gestion · Contacto directo,26 al 31 dic (en mora),DIC_AN_MG_ContactoDirecto.gif,Email_DIC_AN_MG_ContactoDirecto.html,"Como lo platicamos, paga hoy."
+AN,08 Pick Quincena y Cierre Mes,Pico cierre de mes · dia 26,26 dic,DIC_AN_Cierre_Dia26.gif,Email_DIC_AN_Cierre_Dia26.html,Cierra diciembre al día.
+AN,08 Pick Quincena y Cierre Mes,Pico cierre de mes · dia 27,27 dic,DIC_AN_Cierre_Dia27.gif,Email_DIC_AN_Cierre_Dia27.html,"Un pago hoy, un cierre en orden."
+AN,08 Pick Quincena y Cierre Mes,Pico cierre de mes · dia 28,28 dic,DIC_AN_Cierre_Dia28.gif,Email_DIC_AN_Cierre_Dia28.html,Quedan pocos días para cerrar el año.
+AN,08 Pick Quincena y Cierre Mes,Pico cierre de mes · dia 29,29 dic,DIC_AN_Cierre_Dia29.gif,Email_DIC_AN_Cierre_Dia29.html,Mañana cobras. Cierra el año al día.
+AN,08 Pick Quincena y Cierre Mes,Pico cierre de mes · dia 30,30 dic,DIC_AN_Cierre_Dia30.gif,Email_DIC_AN_Cierre_Dia30.html,Hoy cobraste. Empieza 2027 sin atrasos.
+AN,08 Pick Quincena y Cierre Mes,Pico cierre de mes · dia 31,31 dic,DIC_AN_Cierre_Dia31.gif,Email_DIC_AN_Cierre_Dia31.html,Despide 2026 con tu tarjeta al día.
+AN,12 Triggers,Trigger · No contesta / Buzon,"26 al 31 dic (en mora, tras la llamada)",DIC_AN_TRG_NoContesta.gif,Email_DIC_AN_TRG_NoContesta.html,Te llamamos y no te encontramos.
+AN,12 Triggers,Trigger · Rechazado,"26 al 31 dic (en mora, tras la llamada)",DIC_AN_TRG_Rechazado.gif,Email_DIC_AN_TRG_Rechazado.html,"Sin llamadas: tu pago, en minutos."
+AN,12 Triggers,Trigger · Sin compromiso,"26 al 31 dic (en mora, tras la llamada)",DIC_AN_TRG_SinCompromiso.gif,Email_DIC_AN_TRG_SinCompromiso.html,Elige tu momento antes de que acabe el año.
+AN,12 Triggers,Trigger · Compromiso,"26 al 31 dic (en mora, tras la llamada)",DIC_AN_TRG_Compromiso.gif,Email_DIC_AN_TRG_Compromiso.html,Gracias por tu compromiso de pago.
+AN,12 Triggers,Trigger · Intencion de pago,"26 al 31 dic (en mora, tras la llamada)",DIC_AN_TRG_IntencionPago.gif,Email_DIC_AN_TRG_IntencionPago.html,Tu pago está a un clic.
