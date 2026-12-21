@@ -68,10 +68,10 @@ AN,12 Triggers,Trigger · Rechazado,"26 al 31 dic (en mora, tras la llamada)",DI
 AN,12 Triggers,Trigger · Sin compromiso,"26 al 31 dic (en mora, tras la llamada)",DIC_AN_TRG_SinCompromiso.gif,Email_DIC_AN_TRG_SinCompromiso.html,Elige tu momento antes de que acabe el año.
 AN,12 Triggers,Trigger · Compromiso,"26 al 31 dic (en mora, tras la llamada)",DIC_AN_TRG_Compromiso.gif,Email_DIC_AN_TRG_Compromiso.html,Gracias por tu compromiso de pago.
 AN,12 Triggers,Trigger · Intencion de pago,"26 al 31 dic (en mora, tras la llamada)",DIC_AN_TRG_IntencionPago.gif,Email_DIC_AN_TRG_IntencionPago.html,Tu pago está a un clic.
-NAV,13 P3-P5 Preventivo NOV,PrevNOV · P5 · dias 14-15,21 y 22 dic (dias 14 y 15),DIC_NAV_Dia15_P5.gif,Email_DIC_NAV_PrevNOV_Dias14a15_P5.html,Cuida tu historial y evita $150 más.
-NAV,13 P3-P5 Preventivo NOV,PrevNOV · P3 · dias 14-15,21 y 22 dic (dias 14 y 15),DIC_NAV_Dia15_P3.gif,Email_DIC_NAV_PrevNOV_Dias14a15_P3.html,Mañana se suman $150. Hoy puedes evitarlo.
-NAV,13 P3-P5 Preventivo NOV,PrevNOV · Saldo bajo · dias 14-15,21 y 22 dic (dias 14 y 15),DIC_NAV_MG_SaldosBajos.gif,Email_DIC_NAV_PrevNOV_Dias14a15_SaldoBajo.html,Un solo pago y quedas al día.
-NAV,13 P3-P5 Preventivo NOV,PrevNOV · P5 · dia 16,23 dic (dia 16),DIC_NAV_Dia16_P5.gif,Email_DIC_NAV_PrevNOV_Dia16_P5.html,Corrígelo hoy y cuida tu historial.
-NAV,13 P3-P5 Preventivo NOV,PrevNOV · P3 · dia 16,23 dic (dia 16),DIC_NAV_Dia16_P3.gif,Email_DIC_NAV_PrevNOV_Dia16_P3.html,Evita más cargos antes de Navidad.
-AN,13 P3-P5 Preventivo NOV,PrevNOV · P5 · dias 21-23,28 y 30 dic (dias 21 y 23),DIC_AN_Dias21a24_P5.gif,Email_DIC_AN_PrevNOV_Dias21a23_P5.html,Cierra el año como siempre: al día.
-AN,13 P3-P5 Preventivo NOV,PrevNOV · P3 · dias 21-23,28 y 30 dic (dias 21 y 23),DIC_AN_Dias21a24_P3.gif,Email_DIC_AN_PrevNOV_Dias21a23_P3.html,Cierra 2026 con tu tarjeta al día.
+NAV,13 P3-P5 Preventivo NOV,PrevNOV · P5 · dias 14-15,21 y 22 dic (dias 14 y 15),DIC_PrevNOV_Racha_P5.gif,Email_DIC_NAV_PrevNOV_Dias14a15_P5.html,Siempre a tiempo. No rompas tu racha.
+NAV,13 P3-P5 Preventivo NOV,PrevNOV · P3 · dias 14-15,21 y 22 dic (dias 14 y 15),DIC_PrevNOV_Repitelo_P3.gif,Email_DIC_NAV_PrevNOV_Dias14a15_P3.html,Ya lo hiciste una vez. Repítelo hoy.
+NAV,13 P3-P5 Preventivo NOV,PrevNOV · Saldo bajo · dias 14-15,21 y 22 dic (dias 14 y 15),DIC_PrevNOV_Poquito_SaldoBajo.gif,Email_DIC_NAV_PrevNOV_Dias14a15_SaldoBajo.html,Tu saldo es poquito. El cargo no.
+NAV,13 P3-P5 Preventivo NOV,PrevNOV · P5 · dia 16,23 dic (dia 16),DIC_PrevNOV_Frenalo_Dia16.gif,Email_DIC_NAV_PrevNOV_Dia16_P5.html,Ya se sumaron $150. Evita $100 más.
+NAV,13 P3-P5 Preventivo NOV,PrevNOV · P3 · dia 16,23 dic (dia 16),DIC_PrevNOV_Frenalo_Dia16.gif,Email_DIC_NAV_PrevNOV_Dia16_P3.html,Ya se sumaron $150. Evita $100 más.
+AN,13 P3-P5 Preventivo NOV,PrevNOV · P5 · dias 21-23,28 y 30 dic (dias 21 y 23),DIC_PrevNOV_Frenalo_Dia16.gif,Email_DIC_AN_PrevNOV_Dias21a23_P5.html,Ya se sumaron $150. Evita $100 más.
+AN,13 P3-P5 Preventivo NOV,PrevNOV · P3 · dias 21-23,28 y 30 dic (dias 21 y 23),DIC_PrevNOV_Frenalo_Dia16.gif,Email_DIC_AN_PrevNOV_Dias21a23_P3.html,Ya se sumaron $150. Evita $100 más.
